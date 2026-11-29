@@ -115,7 +115,7 @@ document.querySelector('#app').innerHTML = `
 
       <div class="about-image image-reveal">
         <img
-          src="/images/hero-architecture.png"
+          src="/images/about-image.png"
           alt="Contemporary architecture showcasing concrete, timber and natural materials"
           loading="lazy"
         />
