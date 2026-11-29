@@ -1,0 +1,57 @@
+
+/* =========================================
+   NORTHLINE — BLACK BLOCK TEXT REVEAL
+========================================= */
+
+.reveal-text {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.reveal-inner {
+  display: inline-block;
+  transform: translateY(110%);
+  will-change: transform;
+}
+
+.reveal-mask {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  background: #111111;
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+/* =========================================
+   IMAGE REVEAL
+========================================= */
+
+.image-reveal {
+  overflow: hidden;
+  position: relative;
+}
+
+.image-reveal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
