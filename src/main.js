@@ -139,7 +139,7 @@ document.querySelector('#app').innerHTML = `
 
         <a href="#projects" class="about-link">
           <span>DISCOVER NORTHLINE</span>
-          <span class="about-link-arrow">↗</span>
+          <span class="about-link-arrow">↗︎</span>
         </a>
       </div>
 
@@ -184,7 +184,7 @@ document.querySelector('#app').innerHTML = `
     <h3>The Ridge House</h3>
   </div>
   <span class="project-location">ANTIPOLO, PHILIPPINES</span>
-  <span class="project-arrow">↗</span>
+  <span class="project-arrow">↗︎</span>
 </div>
         </article>
 
@@ -205,7 +205,7 @@ document.querySelector('#app').innerHTML = `
     <h3>The Form Studio</h3>
   </div>
   <span class="project-location">MAKATI, PHILIPPINES</span>
-  <span class="project-arrow">↗</span>
+  <span class="project-arrow">↗︎</span>
 </div>
         </article>
 
@@ -226,7 +226,7 @@ document.querySelector('#app').innerHTML = `
     <h3>Solace Residence</h3>
   </div>
   <span class="project-location">TAGAYTAY, PHILIPPINES</span>
-  <span class="project-arrow">↗</span>
+  <span class="project-arrow">↗︎</span>
 </div>
         </article>
 
@@ -267,28 +267,28 @@ document.querySelector('#app').innerHTML = `
           <span class="service-number">01</span>
           <span class="service-name">Residential Construction</span>
           <span class="service-description">Spaces designed for living</span>
-          <span class="service-arrow">↗</span>
+          <span class="service-arrow">↗︎</span>
         </a>
 
         <a href="#contact" class="service-item">
           <span class="service-number">02</span>
           <span class="service-name">Commercial Construction</span>
           <span class="service-description">Built for business and growth</span>
-          <span class="service-arrow">↗</span>
+          <span class="service-arrow">↗︎</span>
         </a>
 
         <a href="#contact" class="service-item">
           <span class="service-number">03</span>
           <span class="service-name">Design & Build</span>
           <span class="service-description">From concept to completion</span>
-          <span class="service-arrow">↗</span>
+          <span class="service-arrow">↗︎</span>
         </a>
 
         <a href="#contact" class="service-item">
           <span class="service-number">04</span>
           <span class="service-name">Renovation & Remodeling</span>
           <span class="service-description">Reimagining existing spaces</span>
-          <span class="service-arrow">↗</span>
+          <span class="service-arrow">↗︎</span>
         </a>
 
       </div>
@@ -331,7 +331,7 @@ document.querySelector('#app').innerHTML = `
 
           <a href="mailto:hello@northlineconstruction.com" class="contact-cta">
             START A PROJECT
-            <span>↗</span>
+            <span>↗︎</span>
           </a>
         </div>
 
